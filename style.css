@@ -1,0 +1,115 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #f7e9ff, #ffe8e0);
+    color: #333;
+    transition: background 0.5s ease, color 0.5s ease;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    font-size: 2.6rem;
+    margin-bottom: 40px;
+    color: #5a2ca0;
+    opacity: 0;
+    animation: fadeIn 1.2s forwards;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+@media (min-width: 768px) {
+    .recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .recipe-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+.recipe {
+    background: #ffffffcc;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+    opacity: 0;
+    animation: fadeUp 1s forwards;
+}
+
+.recipe:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.img-wrapper {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+img {
+    width: 500px;
+    height: auto;
+    border-radius: 12px;
+}
+
+
+.img-wrapper:hover img {
+    transform: scale(1.07);
+    filter: brightness(1.15);
+}
+
+h2 {
+    font-family: "Playfair Display", serif;
+    color: #9c27b0;
+    margin: 0 0 10px;
+}
+
+h3 {
+    margin-top: 20px;
+    margin-bottom: 6px;
+    text-decoration: underline;
+    color: #5a2ca0;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1rem;
+    background: #ffffffbb;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeUp {
+    0% {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0;}
+    100% { opacity: 1;}
+}
+
